@@ -9,7 +9,8 @@ time: 10:00
 
 people:
     -   name: Alberto Veneri
-        affiliation: Alberto Veneri is a Member of Technical Staff at Domyn, where he trains Large Language Models from scratch for critical sectors requiring full control over the training pipeline. He completed his PhD in Computer Science at Ca' Foscari University of Venice in 2025, during which he was also a graduate fellow at ISTI-CNR. His research interests sit at the intersection of Explainable Artificial Intelligence (XAI), Information Retrieval (IR), and Natural Language Processing (NLP), with a focus on developing interpretable, effective, and efficient ranking and language models. His doctoral work has been published in leading international venues and spans theoretical and regulatory frameworks for AI explainability, inherently interpretable learning-to-rank models, and cross-encoder efficiency.
+        affiliation: Domyn
+        bio: Alberto Veneri is a Member of Technical Staff at Domyn, where he trains Large Language Models from scratch for critical sectors requiring full control over the training pipeline. He completed his PhD in Computer Science at Ca' Foscari University of Venice in 2025, during which he was also a graduate fellow at ISTI-CNR. His research interests sit at the intersection of Explainable Artificial Intelligence (XAI), Information Retrieval (IR), and Natural Language Processing (NLP), with a focus on developing interpretable, effective, and efficient ranking and language models. His doctoral work has been published in leading international venues and spans theoretical and regulatory frameworks for AI explainability, inherently interpretable learning-to-rank models, and cross-encoder efficiency.
 
 location: https://teams.microsoft.com/meet/3663464330036286?p=ntX7uOEEoqhjUU64iZ
 
