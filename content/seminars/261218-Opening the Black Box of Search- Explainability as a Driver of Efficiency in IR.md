@@ -6,6 +6,8 @@ type: Young
 tags: []
 date: 18-12-2026
 time: 10:00
+video_link: https://youtu.be/3A2u5wrH4j8
+resources: ["261218-Opening the Black Box of Search- Explainability as a Driver of Efficiency in IR.pdf"]
 
 people:
     -   name: Alberto Veneri
